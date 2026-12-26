@@ -63,22 +63,27 @@ export default function Footer() {
 
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Quick Help
+              Company &amp; Legal
             </h3>
             <ul className="mt-3 space-y-2 text-sm text-slate-600">
               <li>
-                <Link to="/exam-photo-resizer#how-to-use" className="hover:text-brand-700">
-                  How to Use (3 Steps)
+                <Link to="/about" className="hover:text-brand-700">
+                  About
                 </Link>
               </li>
               <li>
-                <Link to="/exam-photo-resizer#size-chart" className="hover:text-brand-700">
-                  Exam Photo Size Chart
+                <Link to="/privacy-policy" className="hover:text-brand-700">
+                  Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link to="/exam-photo-resizer#faq" className="hover:text-brand-700">
-                  FAQ
+                <Link to="/terms" className="hover:text-brand-700">
+                  Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact" className="hover:text-brand-700">
+                  Contact
                 </Link>
               </li>
             </ul>

@@ -13,17 +13,31 @@ import {
   ArrowRight,
   Clock,
   Sparkles,
+  CheckCircle2,
+  AlertTriangle,
 } from 'lucide-react';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import CookieBanner from './components/CookieBanner';
 import ResizerTool from './components/ResizerTool';
 import HowToUse from './components/HowToUse';
 import SizeChartTable from './components/SizeChartTable';
 import FaqSection from './components/FaqSection';
 import AdSlot from './components/AdSlot';
 import PricingModal from './components/PricingModal';
+import {
+  PrivacyPolicyPage,
+  AboutPage,
+  ContactPage,
+  TermsPage,
+} from './pages/LegalPages';
 import { BRAND_CONFIG } from './config/brand';
-import { HOME_META, HOME_FAQS, SEO_PAGES } from './data/seoPages';
+import {
+  HOME_META,
+  HOME_FAQS,
+  PLATFORM_HOME_FAQS,
+  SEO_PAGES,
+} from './data/seoPages';
 import { EXAM_PRESETS } from './data/presets';
 import { usePageMeta } from './hooks/usePageMeta';
 import { isProUnlocked, activateProPlan } from './utils/downloadQuota';
@@ -74,6 +88,29 @@ const TOOLS_CATALOG = [
     icon: HomeIcon,
     status: 'soon',
     accent: 'bg-slate-200 text-slate-500',
+  },
+];
+
+const WHY_PILLARS = [
+  {
+    icon: ShieldCheck,
+    title: '100% Private',
+    text: 'Every tool runs inside your browser. Your photos and documents never touch any server.',
+  },
+  {
+    icon: Zap,
+    title: 'No Watermark',
+    text: 'Download clean, exam-ready JPGs without any corner logos or forced branding.',
+  },
+  {
+    icon: CheckCircle2,
+    title: 'Free & Unlimited',
+    text: 'No daily download limits, no account signup, and no hidden paywalls.',
+  },
+  {
+    icon: Smartphone,
+    title: 'Mobile Friendly',
+    text: 'Built for Indian smartphone users—touch-drag crop, zoom, and save directly to gallery.',
   },
 ];
 
@@ -187,6 +224,38 @@ function MultiToolHomePage({ isPro }) {
         </div>
       </section>
 
+      {/* Why FormJugaad */}
+      <section className="mt-14">
+        <div className="mb-8 text-center">
+          <span className="text-xs font-bold uppercase tracking-widest text-brand-600">
+            Built for India
+          </span>
+          <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+            Why {BRAND_CONFIG.name}?
+          </h2>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {WHY_PILLARS.map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+              >
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-3 text-base font-bold text-slate-900">{item.title}</h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm">
+                  {item.text}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
       {/* More Tools Coming Soon Section */}
       <section className="mt-12 rounded-3xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-50 px-3 py-1 text-xs font-bold text-brand-700">
@@ -205,6 +274,9 @@ function MultiToolHomePage({ isPro }) {
           free with unlimited exports.
         </p>
       </section>
+
+      {/* Homepage FAQ (5 questions) */}
+      <FaqSection title="Frequently Asked Questions" items={PLATFORM_HOME_FAQS} />
 
       <AdSlot variant="banner" isPro={isPro} className="mt-8" />
     </main>
@@ -256,10 +328,55 @@ function ExamResizerPage(toolProps) {
       {/* Main Tool */}
       <ResizerTool initialPresetId={initialPresetId} {...toolProps} />
 
-      {/* Below-the-fold SEO & Utility sections */}
+      {/* How to Use (3 steps) */}
       <HowToUse />
+
+      {/* Detailed Guide + Common Rejection Reasons */}
+      <section className="mx-auto mt-6 grid gap-6 lg:grid-cols-2">
+        <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+          <h2 className="text-xl font-bold tracking-tight text-slate-900">
+            How to resize photo for SSC/UPSC/IBPS forms
+          </h2>
+          <ol className="mt-4 list-decimal space-y-2.5 pl-5 text-sm leading-relaxed text-slate-600">
+            <li>
+              <strong>Select your exam preset:</strong> Choose SSC CGL/CHSL, UPSC, IBPS/Bank, Railway RRB, NEET, JEE Main, or Custom from the dropdown. Switch between <strong>Passport Photo</strong> and <strong>Signature</strong> tabs as needed.
+            </li>
+            <li>
+              <strong>Upload &amp; frame cleanly:</strong> Drop or pick a front-facing photo from your phone or PC. Drag inside the locked aspect box so your head and shoulders are centered.
+            </li>
+            <li>
+              <strong>Optional Name &amp; Date:</strong> If your exam notification asks for a Name and Date of Photo (DOP), turn on the toggle and enter your details.
+            </li>
+            <li>
+              <strong>Verify KB limit &amp; download:</strong> Our auto-compressor targets the exact KB range. Once you see the green <em>Within Limit</em> badge, download your JPG file.
+            </li>
+          </ol>
+        </article>
+
+        <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+          <h2 className="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900">
+            <AlertTriangle className="h-5 w-5 text-amber-500" />
+            Common Photo &amp; Signature Rejection Reasons
+          </h2>
+          <ul className="mt-4 list-disc space-y-2.5 pl-5 text-sm leading-relaxed text-slate-600">
+            <li>
+              <strong>Blurry or low-light selfies:</strong> Always take your photo in even front lighting against a plain light wall without shadows on your face.
+            </li>
+            <li>
+              <strong>Caps, goggles, or tilted face:</strong> Keep both ears visible and look straight at the camera without sunglasses or headwear.
+            </li>
+            <li>
+              <strong>Signature in ALL CAPS or lined paper:</strong> Sign with black or blue ink on plain unruled white paper—never in block capital letters.
+            </li>
+            <li>
+              <strong>Wrong KB size or format:</strong> Portals reject PNGs or files outside the strict KB range. Always upload the exported `.jpg` file.
+            </li>
+          </ul>
+        </article>
+      </section>
+
       <SizeChartTable />
-      <FaqSection title="Frequently Asked Questions" items={HOME_FAQS} />
+      <FaqSection title="Exam Photo Resizer – FAQ" items={HOME_FAQS} />
 
       {/* Ad slot above footer (blank space when disabled) */}
       <AdSlot variant="banner" isPro={toolProps.isPro} className="mt-6" />
@@ -272,6 +389,8 @@ function ExamSeoPage({ page, ...toolProps }) {
     title: `${page.title} | ${BRAND_CONFIG.name}`,
     description: page.description,
   });
+
+  const preset = EXAM_PRESETS[page.presetId];
 
   return (
     <main className="mx-auto max-w-6xl px-4 pb-6 pt-6 sm:px-6 sm:pt-8">
@@ -296,7 +415,7 @@ function ExamSeoPage({ page, ...toolProps }) {
       {/* Preselected Tool */}
       <ResizerTool initialPresetId={page.presetId} {...toolProps} />
 
-      {/* Unique SEO Guide (~150 words) */}
+      {/* Unique SEO Guide */}
       <article className="mx-auto mt-12 max-w-3xl rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
           About {page.heading} Requirements
@@ -306,13 +425,48 @@ function ExamSeoPage({ page, ...toolProps }) {
             <p key={idx}>{text}</p>
           ))}
         </div>
+
+        {/* Exam-specific Size Table */}
+        {preset && (
+          <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 bg-slate-50 font-bold uppercase tracking-wider text-slate-600">
+                  <th className="px-4 py-3">Document Type</th>
+                  <th className="px-4 py-3">Dimensions</th>
+                  <th className="px-4 py-3">File Size (KB)</th>
+                  <th className="px-4 py-3">Format</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-slate-900">Passport Photo</td>
+                  <td className="px-4 py-3 text-slate-700">
+                    {preset.photo.displaySize} ({preset.photo.unitNote})
+                  </td>
+                  <td className="px-4 py-3 font-semibold text-emerald-700">
+                    {preset.photo.minKB}–{preset.photo.maxKB} KB
+                  </td>
+                  <td className="px-4 py-3 text-slate-700">{preset.photo.format}</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-slate-900">Signature</td>
+                  <td className="px-4 py-3 text-slate-700">
+                    {preset.signature.displaySize} ({preset.signature.unitNote})
+                  </td>
+                  <td className="px-4 py-3 font-semibold text-blue-700">
+                    {preset.signature.minKB}–{preset.signature.maxKB} KB
+                  </td>
+                  <td className="px-4 py-3 text-slate-700">{preset.signature.format}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        )}
       </article>
 
-      {/* Exam-specific FAQ */}
+      {/* Exam-specific FAQ (3 questions) */}
       <FaqSection title={`${page.heading} – FAQ`} items={page.faqs} />
-
-      {/* Quick Size Chart for comparison */}
-      <SizeChartTable />
 
       {/* Ad slot above footer (blank space when disabled) */}
       <AdSlot variant="banner" isPro={toolProps.isPro} className="mt-6" />
@@ -359,11 +513,16 @@ export default function App() {
             path="/railway-photo-resizer"
             element={<ExamSeoPage page={SEO_PAGES.railway} {...sharedToolProps} />}
           />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/terms" element={<TermsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </div>
 
       <Footer />
+      <CookieBanner />
 
       <PricingModal
         open={pricingOpen}

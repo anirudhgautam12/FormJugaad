@@ -1,8 +1,31 @@
 export const HOME_META = {
-  title: 'Exam Photo Resizer – SSC, UPSC, IBPS & Railway Photo/Signature Tool',
+  title: 'Exam Photo Resizer – SSC, UPSC, IBPS, RRB, NEET & JEE Tool',
   description:
-    'Free online Exam Photo Resizer for SSC CGL/CHSL, UPSC, IBPS/Bank, and Railway RRB. Crop, resize, change background, and compress to exact KB limits in your browser. Your photo never leaves your device.',
+    'Free online Exam Photo Resizer for SSC CGL/CHSL, UPSC, IBPS/Bank, Railway RRB, NEET, JEE Main, GATE, CTET, UP Police & Agniveer. Crop, resize, add Name & Date, and compress to exact KB limits in your browser.',
 };
+
+export const PLATFORM_HOME_FAQS = [
+  {
+    q: 'What is FormJugaad and who is it built for?',
+    a: 'FormJugaad is a free, browser-based utility suite built for Indian students, government job aspirants, and everyday users. Instead of installing heavy apps or paying cyber cafes for simple tasks, you can resize exam photos, signatures, and soon create biodatas, invitations, GST invoices, and rent receipts in seconds.',
+  },
+  {
+    q: 'Are my photos or personal documents uploaded to any server?',
+    a: 'Never. Every tool on FormJugaad runs 100% locally inside your web browser using client-side APIs like HTML5 Canvas. Your photo never leaves your device, and we do not store or view any files you process.',
+  },
+  {
+    q: 'Do I need to create an account or pay to remove watermarks?',
+    a: 'No signup, no login, and no watermarks. All live tools on FormJugaad are completely free and unlimited for personal use.',
+  },
+  {
+    q: 'Does FormJugaad work on mobile phones?',
+    a: 'Yes! All tools are mobile-first. You can pick a photo straight from your phone gallery, drag with your finger to crop, adjust compression, and download the final JPG file directly.',
+  },
+  {
+    q: 'When will Biodata Maker, Wedding Invitation, GST Invoice, and Rent Receipt launch?',
+    a: 'We are actively building and testing these upcoming tools. Bookmark FormJugaad and check back soon—each new tool will follow the same fast, no-signup, privacy-first approach.',
+  },
+];
 
 export const HOME_FAQS = [
   {
@@ -18,12 +41,16 @@ export const HOME_FAQS = [
     a: 'When you pick an exam preset, our compressor automatically searches for the best JPG quality that hits the target KB range. A green tick confirms the output is within the exam limit; a red warning tells you if it is too small or too large so you can adjust the slider easily.',
   },
   {
+    q: 'How do I add my Name and Date of Photo (DOP) for SSC or Bank forms?',
+    a: 'In Passport Photo mode, simply turn on the "Add Name & Date on Photo" toggle, type your name in capital letters, and pick your photo date. A clean white strip is added at the bottom automatically.',
+  },
+  {
     q: 'What if my photo is still below the minimum KB (like 20 KB)?',
     a: 'Small images or plain white backgrounds can compress very efficiently below 20 KB. Move the compression slider to the right (higher quality) or slightly zoom in so more detail is preserved.',
   },
   {
     q: 'Is this tool completely free and unlimited?',
-    a: 'Yes! No login, no watermark, and no daily download limit—everything is free and unlimited. Optional Premium (₹29 one-time / ₹99 lifetime) is planned for extra features like batch downloads, AI background removal, and an ad-free workspace.',
+    a: 'Yes! No login, no watermark, and no daily download limit—everything is free and unlimited.',
   },
 ];
 
@@ -39,7 +66,7 @@ export const SEO_PAGES = {
     badge: 'SSC CGL / CHSL Preset Loaded',
     paragraphs: [
       'Applying for SSC CGL, CHSL, MTS, CPO, or GD Constable requires strict adherence to photo and signature dimensions so your application is not rejected during scrutiny. The Staff Selection Commission asks for a recent colour passport-size photograph measuring 3.5 cm in width by 4.5 cm in height, saved in JPG/JPEG format between 20 KB and 50 KB. Your signature must be signed on white paper in black or blue ink, cropped cleanly to 4 cm × 3 cm, and compressed between 10 KB and 20 KB.',
-      'This SSC Photo Resizer automatically locks the exact aspect ratio, converts 3.5 × 4.5 cm cleanly at 300 DPI (413 × 531 pixels), and targets the safe middle of the 20–50 KB range. You can zoom, pan, rotate, or switch the background to plain white or light blue right in your browser. Best of all, no image is ever uploaded anywhere—your photo never leaves your device.',
+      'This SSC Photo Resizer automatically locks the exact aspect ratio, converts 3.5 × 4.5 cm cleanly at 300 DPI (413 × 531 pixels), and targets the safe middle of the 20–50 KB range. You can also toggle the Name & Date (DOP) strip at the bottom if your notification asks for it. Best of all, no image is ever uploaded anywhere—your photo never leaves your device.',
     ],
     faqs: [
       {
@@ -54,10 +81,6 @@ export const SEO_PAGES = {
         q: 'Can I wear spectacles or a cap in my SSC photo?',
         a: 'No. Always upload a clear front-facing photo without caps, hats, or dark/tinted glasses. Both ears should be clearly visible on a plain light background.',
       },
-      {
-        q: 'Will my SSC photo lose clarity after compressing to 20–50 KB?',
-        a: 'Our binary-search JPG compressor picks the highest possible quality that still stays inside the 20–50 KB window, keeping your face sharp and clear.',
-      },
     ],
   },
   upsc: {
@@ -71,12 +94,12 @@ export const SEO_PAGES = {
     badge: 'UPSC Preset Loaded',
     paragraphs: [
       'The Union Public Service Commission (UPSC) online application portal enforces strict pixel and file-size rules for both photographs and scanned signatures. For Civil Services (CSE/IAS), CDS, NDA, CAPF, and other UPSC forms, your photograph must be a square JPG image of 350 × 350 pixels with a file size between 20 KB and 300 KB. Likewise, your scanned signature must be 350 × 350 pixels and stay within the 20 KB to 300 KB limit.',
-      'Many candidates get form upload errors because their phone camera shoots rectangular 4:3 images over 2 MB. This UPSC Photo Resizer immediately gives you a fixed 1:1 square crop frame, pan and zoom sliders, rotation controls, and optional white or light-blue background fill. Our auto-compressor targets a crisp, high-quality JPG comfortably inside 20–300 KB—and because processing uses the browser Canvas API, your photo never leaves your device.',
+      'Many candidates get form upload errors because their phone camera shoots rectangular 4:3 images over 2 MB. This UPSC Photo Resizer immediately gives you a fixed 1:1 square crop frame, pan and zoom sliders, and rotation controls. Our auto-compressor targets a crisp, high-quality JPG comfortably inside 20–300 KB—and because processing uses the browser Canvas API, your photo never leaves your device.',
     ],
     faqs: [
       {
         q: 'What are the exact UPSC photo pixel dimensions?',
-        a: 'UPSC specifies 350 × 350 pixels (square) in JPG format, with file size between 20 KB and 300 KB. Some notifications allow up to 1000×1000 px, so always check your latest official PDF.',
+        a: 'UPSC specifies 350 × 350 pixels (square) in JPG format, with file size between 20 KB and 300 KB. Always check your latest official notification PDF for any updates.',
       },
       {
         q: 'How do I resize a wide signature into 350×350 px?',
@@ -85,10 +108,6 @@ export const SEO_PAGES = {
       {
         q: 'Does UPSC accept PNG or PDF for photo upload?',
         a: 'No, UPSC strictly requires JPG/JPEG format. This tool automatically exports a standard JPG file named upsc-photo.jpg or upsc-signature.jpg.',
-      },
-      {
-        q: 'Is it safe to resize my UPSC ID/photo here?',
-        a: 'Yes. This website has no backend server or database. Everything runs locally inside your mobile or laptop browser.',
       },
     ],
   },
@@ -118,10 +137,6 @@ export const SEO_PAGES = {
         q: 'Can I use this same preset for SBI PO and SBI Clerk?',
         a: 'Yes! SBI and most Indian public sector bank exams follow the same 200×230 px (20–50 KB) photo and 140×60 px (10–20 KB) signature specifications. Always double-check the latest notification.',
       },
-      {
-        q: 'Does it work on mobile phones?',
-        a: 'Yes. You can pick a photo straight from your phone gallery, pinch-free zoom using the slider, drag to position your face, and download ibps-photo.jpg directly.',
-      },
     ],
   },
   railway: {
@@ -135,7 +150,7 @@ export const SEO_PAGES = {
     badge: 'Railway RRB Preset Loaded',
     paragraphs: [
       'Railway Recruitment Board (RRB) exams—including NTPC, Group D, ALP, Technician, and JE—check uploaded images strictly before issuing admit cards. RRB requires a clear passport photograph measuring 35 mm × 45 mm (413 × 531 pixels at 300 DPI) in JPG format with a file size between 30 KB and 70 KB. For the scanned signature, the required dimension is 50 mm × 20 mm (591 × 236 pixels at 300 DPI) between 30 KB and 70 KB.',
-      'This Railway RRB Photo Resizer sets those exact millimetre dimensions automatically and shows you a live before-and-after preview with exact pixel output and KB size. If your photo background is dark or uneven, use the White or Light Blue background option before compressing to the 30–70 KB target zone. Everything executes privately in your browser using Canvas API—your photo never leaves your device.',
+      'This Railway RRB Photo Resizer sets those exact millimetre dimensions automatically and shows you a live before-and-after preview with exact pixel output and KB size. Everything executes privately in your browser using Canvas API—your photo never leaves your device.',
     ],
     faqs: [
       {
@@ -150,10 +165,7 @@ export const SEO_PAGES = {
         q: 'What background colour does Railway RRB prefer?',
         a: 'RRB recommends a plain white or very light-coloured background with proper front lighting and no shadows across the face.',
       },
-      {
-        q: 'Are there any hidden uploads or login steps?',
-        a: 'Zero uploads, zero logins. Select your photo, adjust crop and compression, and download railway-rrb-photo.jpg right away.',
-      },
     ],
   },
 };
+
