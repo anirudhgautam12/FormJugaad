@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://formjugaad.in/</loc>
+    <loc>https://formjugaad.vercel.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/exam-photo-resizer</loc>
+    <loc>https://formjugaad.vercel.app/exam-photo-resizer</loc>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/ssc-photo-resizer</loc>
+    <loc>https://formjugaad.vercel.app/ssc-photo-resizer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/upsc-photo-resizer</loc>
+    <loc>https://formjugaad.vercel.app/upsc-photo-resizer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/ibps-photo-resizer</loc>
+    <loc>https://formjugaad.vercel.app/ibps-photo-resizer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/railway-photo-resizer</loc>
+    <loc>https://formjugaad.vercel.app/railway-photo-resizer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/about</loc>
+    <loc>https://formjugaad.vercel.app/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/contact</loc>
+    <loc>https://formjugaad.vercel.app/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/privacy-policy</loc>
+    <loc>https://formjugaad.vercel.app/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://formjugaad.in/terms</loc>
+    <loc>https://formjugaad.vercel.app/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -8,5 +8,5 @@
 export const BRAND_CONFIG = {
   name: 'FormJugaad',
   tagline: 'Har form ka jugaad, ek jagah.',
-  domain: 'formjugaad.in',
+  domain: 'formjugaad.vercel.app',
 };
